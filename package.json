@@ -49,8 +49,8 @@
   },
   "devDependencies": {
     "mongodb": "7.9.1",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "yamb": "1.1.0",
     "yamb-markdown": "0.1.5",
     "yamb-microtypo": "0.2.1",
